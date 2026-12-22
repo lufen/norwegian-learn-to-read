@@ -17,7 +17,12 @@ A frontend-only, static web app that helps beginners learn to read and write Nor
 - **Short practice rounds** — up to five distinct tasks, capped by the word level's available content, with matching progress dots and a calm finish-or-continue choice. Changing word levels starts a fresh short round without erasing saved practice. There are no countdowns, streak penalties, or mandatory extra rounds.
 - **Simpler home screen** — a profile-specific “Fortsett å leke” button, picture-based alternatives, and optional word/book suggestions using letters already recognised in the journey. Suggestions rotate on home visits, alternating new practice and revisits where available and avoiding the previous suggestion when alternatives exist. Practice history and per-profile suggestion counts guide selection; viewing a suggestion does not mark it completed. Suggestions never unlock books or certify reading readiness.
 
-See `docs/app-design-spec.md` for the full-app goal, research basis, and the teacher/student rubber-duck review this app has been through.
+Design docs:
+
+- [`docs/product-design.md`](docs/product-design.md): the proposed redesign (not built yet)
+- [`docs/product-baseline.md`](docs/product-baseline.md): what the app does today, reviewed
+- [`docs/research.md`](docs/research.md): learning evidence and useful agent skills
+- [`docs/app-design-spec.md`](docs/app-design-spec.md) and [`docs/little-books-design.md`](docs/little-books-design.md): earlier designs, kept as history
 
 ## Running locally
 
