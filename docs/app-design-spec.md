@@ -1,5 +1,9 @@
 # Norwegian Learn-to-Read — Full App Design Spec
 
+> **Superseded.** Kept as history. The current direction is in
+> [`product-design.md`](product-design.md). Statements here that no longer match
+> the code are listed in [`product-baseline.md`](product-baseline.md), section 5.
+
 > Companion to `docs/little-books-design.md` (which covers the Little Books
 > activity in depth). This doc covers the whole app: what it's for, how its
 > parts fit together, and the research basis for each activity. Written to

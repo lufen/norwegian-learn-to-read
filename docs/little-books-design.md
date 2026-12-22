@@ -1,5 +1,9 @@
 # Little Books — Design One-Pager
 
+> **Superseded.** Kept as history. The current direction is in
+> [`product-design.md`](product-design.md). Statements here that no longer match
+> the code are listed in [`product-baseline.md`](product-baseline.md), section 5.
+
 > **Revision note:** This draft was rubber-ducked by a reading-teacher review
 > before implementation. Section numbers below have been rewritten to fold
 > in that critique directly (not appended as a separate list), because the
